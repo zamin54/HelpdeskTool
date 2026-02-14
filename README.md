@@ -18,7 +18,7 @@
 
 Open **PowerShell as Administrator** and run:
 
-irm https://raw.githubusercontent.com/YOUR_USER/HelpdeskTool/main/HelpdeskTool.ps1 | iex
+irm https://raw.githubusercontent.com/zamin5454/HelpdeskTool/main/HelpdeskTool.ps1 | iex
 
 
 ## 📸 Screenshot
@@ -49,4 +49,5 @@ irm https://raw.githubusercontent.com/YOUR_USER/HelpdeskTool/main/HelpdeskTool.p
 ```
 
 Made with ❤️ for IT helpdesk teams.
+
 
