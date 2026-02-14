@@ -1,17 +1,5 @@
 # 🛠️ IT Helpdesk Tool
 
-A powerful all-in-one PowerShell utility for IT helpdesk technicians. Run it with a single command — no installation needed.
-
-```powershell
-irm https://raw.githubusercontent.com/YOUR_USER/HelpdeskTool/main/HelpdeskTool.ps1 | iex
-```
-
-> ⚠️ **Must be run as Administrator** — the script will auto-elevate if needed.
-
----
-
-## ✨ Features
-
 | # | Tab | What It Does |
 |---|-----|-------------|
 | 1 | **Antivirus Management** | Detect & uninstall third-party antivirus / security software |
@@ -28,23 +16,10 @@ irm https://raw.githubusercontent.com/YOUR_USER/HelpdeskTool/main/HelpdeskTool.p
 
 ## 🚀 Quick Start
 
-### Option 1: One-Liner (Recommended)
 Open **PowerShell as Administrator** and run:
-```powershell
+
 irm https://raw.githubusercontent.com/YOUR_USER/HelpdeskTool/main/HelpdeskTool.ps1 | iex
-```
 
-### Option 2: Download & Run
-```powershell
-# Download
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/YOUR_USER/HelpdeskTool/main/HelpdeskTool.ps1" -OutFile "$env:TEMP\HelpdeskTool.ps1"
-
-# Run
-Set-ExecutionPolicy Bypass -Scope Process -Force
-& "$env:TEMP\HelpdeskTool.ps1"
-```
-
----
 
 ## 📸 Screenshot
 
@@ -73,24 +48,5 @@ Set-ExecutionPolicy Bypass -Scope Process -Force
      [Q] Quit
 ```
 
----
-
-## 🖥️ Requirements
-
-- Windows 10 / 11 / Server 2016+
-- PowerShell 5.1 or newer (comes with Windows)
-- Administrator privileges
-
----
-
-## 📝 License
-
-MIT License — free to use, modify, and distribute.
-
----
-
-## 🙏 Credits
-
-Inspired by the style of [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts).
-
 Made with ❤️ for IT helpdesk teams.
+
